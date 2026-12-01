@@ -155,3 +155,17 @@ Apache-2.0
 | **Observability** | Prometheus + Grafana, OpenTelemetry |
 | **CI/CD** | GitHub Actions, Helm |
 | **Infra** | AWS (EKS, RDS, S3) |
+
+
+## 🧱 Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| **Language** | Java 21, Kotlin 2.0 |
+| **Framework** | Spring Boot 3.2, Spring Cloud |
+| **Database** | PostgreSQL 16 (primary), Redis 7.2 (cache) |
+| **Build** | Maven 3.9 |
+| **Container** | Docker, Kubernetes 1.28 |
+| **Observability** | Prometheus + Grafana, OpenTelemetry |
+| **CI/CD** | GitHub Actions, Helm |
+| **Infra** | AWS (EKS, RDS, S3) |
