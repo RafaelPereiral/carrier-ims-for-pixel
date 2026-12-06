@@ -197,3 +197,9 @@ CREATE INDEX idx_orders_created_status ON orders(created_at, status);
 EXPLAIN ANALYZE SELECT * FROM orders WHERE status='PENDING' LIMIT 100;
 ```
 Look for `Index Scan` — if you see `Seq Scan`, the index is not used.
+
+
+## ✨ Have fun!
+This is a spare-time hobby project.
+No SLA, maintenance happens on free time.
+⭐ Star if you like it!
